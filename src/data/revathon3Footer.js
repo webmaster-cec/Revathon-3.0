@@ -3,7 +3,7 @@ export const revathon3FooterContact = {
   email: 'rassbccec@gmail.com',
   contacts: [
     { label: 'Parvathy Vinayan', value: '+91 70347 42769', href: 'tel:+917034742769' },
-    { label: 'Jotham Koshy Philip', value: '+91 79075 81263', href: 'tel:+917907581263' },
+    { label: 'Jotham Koshy Philip', value: '+91 7907581263', href: 'tel:+917907581263' },
   ],
   socialLinks: [
     { label: 'Instagram', icon: 'instagram', href: 'https://www.instagram.com/ieeerascec/' },
